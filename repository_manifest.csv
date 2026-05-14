@@ -1,0 +1,67 @@
+﻿relative_path,file_type,description,source_original_path,public_release_status,contains_raw_text,contains_record_level_data,notes
+.gitignore,text,"Git ignore rules for private, raw, and large intermediate files.",created_or_release_edited,include,no,no,
+CITATION.cff,cff,Repository citation metadata.,created_or_release_edited,include,no,no,
+configs/feature_extraction_4096_template.yaml,yaml,Configuration template for optional 4096-token hidden-state feature extraction.,created_or_release_edited,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user."
+data_availability.md,md,Data availability statement for the public-safe repository.,created_or_release_edited,include,no,no,
+docs/data_sources.md,md,Detailed data source documentation.,created_or_release_edited,include,no,no,
+docs/limitations_for_reuse.md,md,Reuse limitations and conditional rerun guidance.,created_or_release_edited,include,no,no,
+docs/methods_summary.md,md,Methods summary for released materials.,created_or_release_edited,include,no,no,
+docs/metric_definitions.md,md,Metric definitions used in the repository.,created_or_release_edited,include,no,no,
+docs/prompt_provenance.md,md,Prompt provenance documentation.,created_or_release_edited,include,no,no,
+docs/study_overview.md,md,Short study overview.,created_or_release_edited,include,no,no,
+figures/main_figures/figure1_main_wss95_bar_v2.png,png,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure1_main_wss95_bar_v2.svg,svg,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure2_ablation_wss95_grouped_bar_v2.png,png,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure2_ablation_wss95_grouped_bar_v2.svg,svg,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure3_llama_vs_bm25_wss95.png,png,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure3_llama_vs_bm25_wss95.svg,svg,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure4_wss_ceiling_vs_observed_v2.png,png,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/main_figures/figure4_wss_ceiling_vs_observed_v2.svg,svg,Main manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/README.md,md,Figures directory overview.,created_or_release_edited,include,no,no,
+figures/supplementary_figures/figure10_bootstrap_ci_wss95.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure10_bootstrap_ci_wss95.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure11_bootstrap_ci_auroc.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure11_bootstrap_ci_auroc.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure5_score_separation_by_label_v2.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure5_score_separation_by_label_v2.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure6_llama_vs_bm25_score_relationship_v2.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure6_llama_vs_bm25_score_relationship_v2.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7a_hidden_state_pca_Anmarkrud_2022_v1.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7a_hidden_state_pca_Anmarkrud_2022_v1.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7b_hidden_state_pca_Chan_CD011218_v1.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7b_hidden_state_pca_Chan_CD011218_v1.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7c_hidden_state_pca_Theobald_2021_v1.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure7c_hidden_state_pca_Theobald_2021_v1.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure8_shuffle_control_wss95_v2_balanced.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure8_shuffle_control_wss95_v2_balanced.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure9_shuffle_control_auroc_v2_balanced.png,png,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+figures/supplementary_figures/figure9_shuffle_control_auroc_v2_balanced.svg,svg,Supplementary manuscript figure.,copied_from_current_figures,include,no,no,Public-safe figure asset.
+LICENSE,text,MIT license for code in the repository.,created_or_release_edited,include,no,no,
+README.md,md,Top-level repository overview and reproducibility guidance.,created_or_release_edited,include,no,no,
+repository_manifest.csv,csv,Repository file.,created_or_release_edited,include,no,no,
+requirements.txt,txt,Python dependency list for downstream analyses and optional feature extraction.,created_or_release_edited,include,no,no,
+scripts/analysis/reproduce_threshold_sweep.py,py,Downstream analysis script included for public reproducibility support.,cleaned_from_local_analysis_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/analysis/run_bm25_baseline_v2.py,py,Downstream analysis script included for public reproducibility support.,cleaned_from_local_analysis_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/analysis/run_shuffle_control.py,py,Downstream analysis script included for public reproducibility support.,cleaned_from_local_analysis_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/analysis/tune_threshold_from_predictions.py,py,Downstream analysis script included for public reproducibility support.,cleaned_from_local_analysis_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/feature_extraction/extract_hidden_states.py,py,Public-safe reference implementation for conditional hidden-state feature extraction.,created_or_release_edited,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user."
+scripts/figures/attribution_analysis_v2_precise_builder.py,py,Figure or table generation script included for public reproducibility support.,cleaned_from_local_builder_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/figures/bootstrap_ci_results_v1_builder.py,py,Figure or table generation script included for public reproducibility support.,cleaned_from_local_builder_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/figures/shuffle_label_control_v2_balanced_builder.py,py,Figure or table generation script included for public reproducibility support.,cleaned_from_local_builder_scripts,include,no,no,Users may need to adapt placeholders and local paths; supports conditional downstream rerun.
+scripts/README.md,md,Scripts directory overview.,created_or_release_edited,include,no,no,
+scripts/utilities/criteria_prompt_table_v1_builder.py,py,Utility script included for public reproducibility support.,cleaned_from_local_utility_scripts,include,no,no,Users may need to adapt placeholders and local paths.
+supplementary_data/prompts/anmarkrud_full_criteria.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/prompts/anmarkrud_short_criteria.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/prompts/chan_cd011218_full_criteria.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/prompts/chan_cd011218_short_criteria.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/prompts/theobald_full_criteria_v2.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/prompts/theobald_short_criteria.txt,txt,Prompt template text file for public-safe reuse.,extracted_from_public_safe_prompt_workbook,include,no,no,"Supports conditional end-to-end rerun when source datasets, model access, and compute environment are provided by the user; contains prompt templates and placeholders only, with no real title/abstract records."
+supplementary_data/README.md,md,Supplementary data directory overview.,created_or_release_edited,include,no,no,
+supplementary_data/Supplementary_Data_1_criteria_prompts.xlsx,xlsx,Public-release supplementary criteria prompt workbook.,cleaned_from_submission_package,include,no,no,Workbook cleaned for public release; contains prompt templates and placeholders only.
+tables/aggregate_results/bootstrap_ci_results_v1.xlsx,xlsx,Public-safe aggregate results workbook.,copied_or_cleaned_from_current_tables,include,no,no,Contains aggregate results only; no raw title/abstract records.
+tables/aggregate_results/dataset_characteristics_table_v2.xlsx,xlsx,Public-safe aggregate results workbook.,copied_or_cleaned_from_current_tables,include,no,no,Contains aggregate results only; no raw title/abstract records.
+tables/aggregate_results/manuscript_main_tables_v2_with_bm25_public_safe.xlsx,xlsx,Public-safe aggregate results workbook.,copied_or_cleaned_from_current_tables,include,no,no,Contains aggregate results only; no raw title/abstract records.
+tables/aggregate_results/shuffle_label_control_v2_balanced.xlsx,xlsx,Public-safe aggregate results workbook.,copied_or_cleaned_from_current_tables,include,no,no,Contains aggregate results only; no raw title/abstract records.
+tables/README.md,md,Tables directory overview.,created_or_release_edited,include,no,no,
+tables/supplementary_public/attribution_analysis_v2_precise_scores_public_safe.xlsx,xlsx,Cleaned public-safe supplementary workbook.,cleaned_from_current_tables,include,no,no,Public-safe summary workbook with sensitive record-level text removed.
+tables/supplementary_public/criteria_prompt_table_v1_public_safe.xlsx,xlsx,Cleaned public-safe supplementary workbook.,cleaned_from_current_tables,include,no,no,Public-safe summary workbook with sensitive record-level text removed.

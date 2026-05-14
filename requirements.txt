@@ -1,0 +1,15 @@
+# Downstream analysis and release-material dependencies
+pandas
+numpy
+scikit-learn
+matplotlib
+openpyxl
+rank-bm25
+scipy
+
+# Optional dependencies for hidden-state feature extraction
+torch
+transformers
+accelerate
+tqdm
+pyyaml

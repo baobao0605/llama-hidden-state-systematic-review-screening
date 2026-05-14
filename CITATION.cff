@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and archived repository."
+title: "Tunable High-Recall Screening for Systematic Reviews Using Meta-Llama-3.1-8B-Instruct Hidden-State Logistic Probes"
+authors:
+  - family-names: "Ji"
+    given-names: "Yongzhang"
+affiliation: "Faculty of Psychology, Southwest University"
+version: "1.0.0"
+date-released: "2026-05-13"
+url: "https://github.com/[USERNAME]/llama-hidden-state-systematic-review-screening"
+doi: "10.5281/zenodo.[TO_BE_ADDED]"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "Tunable High-Recall Screening for Systematic Reviews Using Meta-Llama-3.1-8B-Instruct Hidden-State Logistic Probes"
+  authors:
+    - family-names: "Ji"
+      given-names: "Yongzhang"
+  year: 2026
+  notes: "Preprint / journal details to be added."

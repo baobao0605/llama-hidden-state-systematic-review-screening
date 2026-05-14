@@ -1,0 +1,16 @@
+# Dataset: Chan_CD011218
+# Prompt type: full criteria
+# Source: manually structured from review-specific reported eligibility criteria
+
+Review information:
+Include randomised controlled trials, including individually randomised and cluster-randomised trials, that evaluate education-based, engineering-based, incentive-based interventions, or combinations of these interventions, designed to promote seat belt use among people travelling in passenger or commercial vehicles.
+
+Exclude enforcement-based interventions, non-randomised studies, and studies focused on farming or agricultural vehicles.
+
+Relevant outcomes include frequency of seat belt wearing, crash-related injuries, and crash-related mortality.
+
+Candidate title and abstract:
+{title_abstract}
+
+Task context:
+Represent this title/abstract record for systematic review screening. The downstream classifier will predict whether this record should be included or excluded for this review.

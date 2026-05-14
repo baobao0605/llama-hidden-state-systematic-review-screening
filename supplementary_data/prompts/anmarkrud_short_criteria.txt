@@ -1,0 +1,24 @@
+# Dataset: Anmarkrud_2022
+# Prompt type: short criteria
+# Source: AI-assisted, researcher-curated concise criteria summary
+
+Title:
+{title}
+
+Abstract:
+{abstract}
+
+Eligibility criteria:
+Include empirical quantitative studies that examine individual differences in sourcing
+or source evaluation during actual reading of written resources.
+
+Eligible studies should include both an individual difference variable and a sourcing
+measure or sourcing-related outcome, such as source attention, source memory, credibility
+evaluation, or use of source information in comprehension.
+
+Exclude non-empirical papers, reviews, theoretical papers, studies without actual reading,
+studies without both an individual difference variable and a sourcing measure, studies
+focused on atypically developed populations, and studies not published in English.
+
+Task context:
+Represent this record for systematic review screening. The downstream classifier will predict INCLUDE versus EXCLUDE.

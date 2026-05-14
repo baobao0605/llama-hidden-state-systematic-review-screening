@@ -1,0 +1,21 @@
+# Users must obtain source datasets from original providers.
+# Users must adapt column names to their local source files.
+# Model access and suitable compute environment are required.
+# This template reflects the main 4096-token workflow used in the manuscript.
+
+model_name: meta-llama/Meta-Llama-3.1-8B-Instruct
+max_length: 4096
+prompt_type: short_criteria
+hidden_state_layer: final
+token_position: last_token
+input_csv: path/to/source_dataset.csv
+template_file: supplementary_data/prompts/anmarkrud_short_criteria.txt
+output_dir: path/to/output/features
+text_columns:
+  title: title
+  abstract: abstract
+label_column: label
+record_id_column: record_id
+local_files_only: false
+load_in_4bit: false
+torch_dtype: auto

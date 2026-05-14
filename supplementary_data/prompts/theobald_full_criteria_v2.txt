@@ -1,0 +1,21 @@
+# Dataset: Theobald_2021
+# Prompt type: full criteria
+# Source: manually structured from review-specific reported eligibility criteria
+
+Title:
+{title}
+
+Abstract:
+{abstract}
+
+Eligibility criteria:
+Include empirical studies of extended self-regulated learning (SRL) training programs for university students. Eligible training programs must explicitly target SRL and must include direct strategy instruction of cognitive, metacognitive, and/or resource-management strategies. Eligible programs should be extended trainings conducted in real classroom, course, or distance-education settings, rather than one-time laboratory experiments.
+
+Eligible studies must use an experimental or quasi-experimental pre-post control-group design. Studies must include a training group and a control group; if pretest means are not reported, the study should have tested that groups did not differ significantly before the training. Samples should include at least 10 participants per group.
+
+Eligible studies must report sufficient quantitative information to compute effect sizes, such as N, M, and SD, or relevant F-values for the group-by-time interaction. Eligible outcomes must include at least one of the following: academic performance, cognitive strategies, metacognitive strategies, resource-management strategies, or motivational outcomes.
+
+Exclude studies that do not target SRL, do not include a training program, or only support SRL indirectly, such as prompts without direct strategy instruction or general instructional practices such as cooperative learning alone. Exclude studies targeting learning styles rather than SRL strategies. Exclude one-time laboratory experiments, studies not involving university students, studies with school children, workers, trainees, or students with learning disabilities, studies without empirical data, studies without pre-post control-group design, studies without sufficient effect-size information, inaccessible studies, and studies not written in English or German.
+
+Task context:
+Represent this record for systematic review screening. The downstream classifier will predict INCLUDE versus EXCLUDE.

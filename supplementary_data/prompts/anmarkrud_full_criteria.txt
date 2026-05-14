@@ -1,0 +1,19 @@
+# Dataset: Anmarkrud_2022
+# Prompt type: full criteria
+# Source: manually structured from review-specific reported eligibility criteria
+
+Title:
+{title}
+
+Abstract:
+{abstract}
+
+Eligibility criteria:
+Include empirical quantitative studies published in English that examine actual reading of written resources, either text alone or text combined with other representations.
+
+Eligible studies must include both at least one individual-difference variable and at least one measure of sourcing.
+
+Exclude reviews, theoretical papers, non-empirical studies, studies without actual reading, studies without both an individual-difference variable and a sourcing measure, studies on atypically developed populations, non-quantitative studies, and studies not published in English.
+
+Task context:
+Represent this record for systematic review screening. The downstream classifier will predict INCLUDE versus EXCLUDE.

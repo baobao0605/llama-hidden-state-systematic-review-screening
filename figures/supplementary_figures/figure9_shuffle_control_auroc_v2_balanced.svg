@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="700.0" y="22" text-anchor="middle" font-size="18">Pipeline-matched shuffle-label control for AUROC</text>
+<text x="700" y="38" text-anchor="middle" font-size="11">class_weight=&quot;balanced&quot;; C=0.01; 5-fold OOF; B=100 permutations</text>
+<rect x="60" y="75" width="376" height="295" fill="none" stroke="black"/>
+<text x="248.0" y="63" text-anchor="middle" font-size="12">Anmarkrud_2022</text>
+<rect x="60.0" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="85.1" y="318.7" width="24.1" height="51.3" fill="#9AA6B2" stroke="white"/>
+<rect x="110.1" y="87.8" width="24.1" height="282.2" fill="#9AA6B2" stroke="white"/>
+<rect x="135.2" y="75.0" width="24.1" height="295.0" fill="#9AA6B2" stroke="white"/>
+<rect x="160.3" y="357.2" width="24.1" height="12.8" fill="#9AA6B2" stroke="white"/>
+<rect x="185.3" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="210.4" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="235.5" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="260.5" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="285.6" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="310.7" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="335.7" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="360.8" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="385.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="410.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<line x1="410.1" y1="75" x2="410.1" y2="370" stroke="#C0392B" stroke-width="3"/>
+<text x="410.1" y="69" text-anchor="middle" font-size="11" fill="#C0392B">0.961</text>
+<text x="60" y="392" font-size="11">0.37</text>
+<text x="436" y="392" text-anchor="end" font-size="11">1.00</text>
+<rect x="526" y="75" width="376" height="295" fill="none" stroke="black"/>
+<text x="714.0" y="63" text-anchor="middle" font-size="12">Chan_CD011218</text>
+<rect x="526.0" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="551.1" y="292.4" width="24.1" height="77.6" fill="#9AA6B2" stroke="white"/>
+<rect x="576.1" y="323.4" width="24.1" height="46.6" fill="#9AA6B2" stroke="white"/>
+<rect x="601.2" y="183.7" width="24.1" height="186.3" fill="#9AA6B2" stroke="white"/>
+<rect x="626.3" y="75.0" width="24.1" height="295.0" fill="#9AA6B2" stroke="white"/>
+<rect x="651.3" y="90.5" width="24.1" height="279.5" fill="#9AA6B2" stroke="white"/>
+<rect x="676.4" y="168.2" width="24.1" height="201.8" fill="#9AA6B2" stroke="white"/>
+<rect x="701.5" y="106.1" width="24.1" height="263.9" fill="#9AA6B2" stroke="white"/>
+<rect x="726.5" y="261.3" width="24.1" height="108.7" fill="#9AA6B2" stroke="white"/>
+<rect x="751.6" y="307.9" width="24.1" height="62.1" fill="#9AA6B2" stroke="white"/>
+<rect x="776.7" y="338.9" width="24.1" height="31.1" fill="#9AA6B2" stroke="white"/>
+<rect x="801.7" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="826.8" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="851.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="876.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<line x1="876.1" y1="75" x2="876.1" y2="370" stroke="#C0392B" stroke-width="3"/>
+<text x="876.1" y="69" text-anchor="middle" font-size="11" fill="#C0392B">0.922</text>
+<text x="526" y="392" font-size="11">0.20</text>
+<text x="902" y="392" text-anchor="end" font-size="11">0.98</text>
+<rect x="992" y="75" width="376" height="295" fill="none" stroke="black"/>
+<text x="1180.0" y="63" text-anchor="middle" font-size="12">Theobald_2021</text>
+<rect x="992.0" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1017.1" y="338.9" width="24.1" height="31.1" fill="#9AA6B2" stroke="white"/>
+<rect x="1042.1" y="261.3" width="24.1" height="108.7" fill="#9AA6B2" stroke="white"/>
+<rect x="1067.2" y="121.6" width="24.1" height="248.4" fill="#9AA6B2" stroke="white"/>
+<rect x="1092.3" y="75.0" width="24.1" height="295.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1117.3" y="276.8" width="24.1" height="93.2" fill="#9AA6B2" stroke="white"/>
+<rect x="1142.4" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1167.5" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1192.5" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1217.6" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1242.7" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1267.7" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1292.8" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1317.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<rect x="1342.9" y="370.0" width="24.1" height="1.0" fill="#9AA6B2" stroke="white"/>
+<line x1="1342.1" y1="75" x2="1342.1" y2="370" stroke="#C0392B" stroke-width="3"/>
+<text x="1342.1" y="69" text-anchor="middle" font-size="11" fill="#C0392B">0.862</text>
+<text x="992" y="392" font-size="11">0.36</text>
+<text x="1368" y="392" text-anchor="end" font-size="11">0.90</text>
+</svg>

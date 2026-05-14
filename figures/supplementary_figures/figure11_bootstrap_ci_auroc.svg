@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="28" text-anchor="middle" font-size="18">Bootstrap 95% CI for AUROC</text>
+<line x1="90" y1="70" x2="90" y2="430" stroke="black" stroke-width="2"/>
+<line x1="90" y1="430" x2="1160" y2="430" stroke="black" stroke-width="2"/>
+<line x1="86" y1="430.0" x2="90" y2="430.0" stroke="black"/>
+<text x="10" y="434.0" font-size="11">0.0</text>
+<line x1="86" y1="358.0" x2="90" y2="358.0" stroke="black"/>
+<text x="10" y="362.0" font-size="11">0.2</text>
+<line x1="86" y1="286.0" x2="90" y2="286.0" stroke="black"/>
+<text x="10" y="290.0" font-size="11">0.4</text>
+<line x1="86" y1="214.0" x2="90" y2="214.0" stroke="black"/>
+<text x="10" y="218.0" font-size="11">0.6</text>
+<line x1="86" y1="142.0" x2="90" y2="142.0" stroke="black"/>
+<text x="10" y="146.0" font-size="11">0.8</text>
+<line x1="86" y1="70.0" x2="90" y2="70.0" stroke="black"/>
+<text x="10" y="74.0" font-size="11">1.0</text>
+<text x="268.3" y="472" text-anchor="middle" font-size="12">Anmarkrud_2022</text>
+<line x1="240.33333333333337" y1="89.7" x2="240.33333333333337" y2="79.9" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="232.33333333333337" y1="89.7" x2="248.33333333333337" y2="89.7" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="232.33333333333337" y1="79.9" x2="248.33333333333337" y2="79.9" stroke="#3E6AA8" stroke-width="3"/>
+<circle cx="240.33333333333337" cy="84.2" r="6" fill="#3E6AA8"/>
+<text x="240.33333333333337" y="72.2" text-anchor="middle" font-size="11" fill="#3E6AA8">0.960</text>
+<line x1="296.33333333333337" y1="211.8" x2="296.33333333333337" y2="182.5" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="288.33333333333337" y1="211.8" x2="304.33333333333337" y2="211.8" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="288.33333333333337" y1="182.5" x2="304.33333333333337" y2="182.5" stroke="#9A9A9A" stroke-width="3"/>
+<circle cx="296.33333333333337" cy="197.1" r="6" fill="#9A9A9A"/>
+<text x="296.33333333333337" y="185.1" text-anchor="middle" font-size="11" fill="#9A9A9A">0.647</text>
+<text x="625.0" y="472" text-anchor="middle" font-size="12">Chan_CD011218</text>
+<line x1="597.0" y1="113.8" x2="597.0" y2="84.9" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="589.0" y1="113.8" x2="605.0" y2="113.8" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="589.0" y1="84.9" x2="605.0" y2="84.9" stroke="#3E6AA8" stroke-width="3"/>
+<circle cx="597.0" cy="98.1" r="6" fill="#3E6AA8"/>
+<text x="597.0" y="86.1" text-anchor="middle" font-size="11" fill="#3E6AA8">0.922</text>
+<line x1="653.0" y1="270.2" x2="653.0" y2="168.0" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="645.0" y1="270.2" x2="661.0" y2="270.2" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="645.0" y1="168.0" x2="661.0" y2="168.0" stroke="#9A9A9A" stroke-width="3"/>
+<circle cx="653.0" cy="218.3" r="6" fill="#9A9A9A"/>
+<text x="653.0" y="206.3" text-anchor="middle" font-size="11" fill="#9A9A9A">0.588</text>
+<text x="981.7" y="472" text-anchor="middle" font-size="12">Theobald_2021</text>
+<line x1="953.6666666666667" y1="131.2" x2="953.6666666666667" y2="109.4" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="945.6666666666667" y1="131.2" x2="961.6666666666667" y2="131.2" stroke="#3E6AA8" stroke-width="3"/>
+<line x1="945.6666666666667" y1="109.4" x2="961.6666666666667" y2="109.4" stroke="#3E6AA8" stroke-width="3"/>
+<circle cx="953.6666666666667" cy="119.7" r="6" fill="#3E6AA8"/>
+<text x="953.6666666666667" y="107.7" text-anchor="middle" font-size="11" fill="#3E6AA8">0.862</text>
+<line x1="1009.6666666666667" y1="201.4" x2="1009.6666666666667" y2="167.4" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="1001.6666666666667" y1="201.4" x2="1017.6666666666667" y2="201.4" stroke="#9A9A9A" stroke-width="3"/>
+<line x1="1001.6666666666667" y1="167.4" x2="1017.6666666666667" y2="167.4" stroke="#9A9A9A" stroke-width="3"/>
+<circle cx="1009.6666666666667" cy="183.9" r="6" fill="#9A9A9A"/>
+<text x="1009.6666666666667" y="171.9" text-anchor="middle" font-size="11" fill="#9A9A9A">0.684</text>
+<rect x="90" y="484" width="16" height="16" fill="#3E6AA8"/>
+<text x="114" y="496" font-size="12">Llama hidden-state probe</text>
+<rect x="340" y="484" width="16" height="16" fill="#9A9A9A"/>
+<text x="364" y="496" font-size="12">BM25 lexical baseline</text>
+</svg>

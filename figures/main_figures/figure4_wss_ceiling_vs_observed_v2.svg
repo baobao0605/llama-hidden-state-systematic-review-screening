@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760">
+<rect width="100%" height="100%" fill="white"/>
+<text x="120" y="46" font-size="34" font-family="Arial" font-weight="700">Observed WSS@95 relative to theoretical dataset ceiling</text>
+<line x1="120" y1="590.0" x2="1130" y2="590.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="596.0" font-size="18" font-family="Arial">0.0</text>
+<line x1="120" y1="494.0" x2="1130" y2="494.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="500.0" font-size="18" font-family="Arial">0.2</text>
+<line x1="120" y1="398.0" x2="1130" y2="398.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="404.0" font-size="18" font-family="Arial">0.4</text>
+<line x1="120" y1="302.0" x2="1130" y2="302.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="308.0" font-size="18" font-family="Arial">0.6</text>
+<line x1="120" y1="206.0" x2="1130" y2="206.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="212.0" font-size="18" font-family="Arial">0.8</text>
+<line x1="120" y1="110.0" x2="1130" y2="110.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="116.0" font-size="18" font-family="Arial">1.0</text>
+<line x1="120" y1="110" x2="120" y2="590" stroke="black" stroke-width="2"/>
+<line x1="120" y1="590" x2="1130" y2="590" stroke="black" stroke-width="2"/>
+<rect x="169.2" y="172.8" width="91.7" height="417.2" fill="#7A9E7E" stroke="black" stroke-width="1"/>
+<text x="169.2" y="166.8" font-size="18" font-family="Arial">0.869</text>
+<rect x="260.8" y="229.7" width="91.7" height="360.3" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="260.8" y="223.7" font-size="18" font-family="Arial">0.751</text>
+<text x="288.3" y="622" text-anchor="middle" font-size="18" font-family="Arial">Anmarkrud_2022</text>
+<rect x="505.8" y="143.7" width="91.7" height="446.3" fill="#7A9E7E" stroke="black" stroke-width="1"/>
+<text x="505.8" y="137.7" font-size="18" font-family="Arial">0.930</text>
+<rect x="597.5" y="246.7" width="91.7" height="343.3" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="597.5" y="240.7" font-size="18" font-family="Arial">0.715</text>
+<text x="625.0" y="622" text-anchor="middle" font-size="18" font-family="Arial">Chan_CD011218</text>
+<rect x="842.5" y="345.3" width="91.7" height="244.7" fill="#7A9E7E" stroke="black" stroke-width="1"/>
+<text x="842.5" y="339.3" font-size="18" font-family="Arial">0.510</text>
+<rect x="934.2" y="477.8" width="91.7" height="112.2" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="934.2" y="471.8" font-size="18" font-family="Arial">0.234</text>
+<text x="961.7" y="622" text-anchor="middle" font-size="18" font-family="Arial">Theobald_2021</text>
+</svg>

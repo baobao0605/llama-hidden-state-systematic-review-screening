@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760">
+<rect width="100%" height="100%" fill="white"/>
+<text x="120" y="46" font-size="34" font-family="Arial" font-weight="700">WSS@95 for the primary high-recall probe</text>
+<text x="120" y="80" font-size="20" font-family="Arial" fill="#444">A100_4096, short criteria, C=0.01</text>
+<line x1="120" y1="590.0" x2="1140" y2="590.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="596.0" font-size="18" font-family="Arial">0.0</text>
+<line x1="120" y1="494.0" x2="1140" y2="494.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="500.0" font-size="18" font-family="Arial">0.2</text>
+<line x1="120" y1="398.0" x2="1140" y2="398.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="404.0" font-size="18" font-family="Arial">0.4</text>
+<line x1="120" y1="302.0" x2="1140" y2="302.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="308.0" font-size="18" font-family="Arial">0.6</text>
+<line x1="120" y1="206.0" x2="1140" y2="206.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="212.0" font-size="18" font-family="Arial">0.8</text>
+<line x1="120" y1="110.0" x2="1140" y2="110.0" stroke="#DDD" stroke-width="1"/>
+<text x="65" y="116.0" font-size="18" font-family="Arial">1.0</text>
+<line x1="120" y1="110" x2="120" y2="590" stroke="black" stroke-width="2"/>
+<line x1="120" y1="590" x2="1140" y2="590" stroke="black" stroke-width="2"/>
+<rect x="245.0" y="229.7" width="90.0" height="360.3" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="262.0" y="221.7" font-size="18" font-family="Arial">0.751</text>
+<text x="290.0" y="622" text-anchor="middle" font-size="18" font-family="Arial">Anmarkrud_2022</text>
+<rect x="585.0" y="246.7" width="90.0" height="343.3" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="602.0" y="238.7" font-size="18" font-family="Arial">0.715</text>
+<text x="630.0" y="622" text-anchor="middle" font-size="18" font-family="Arial">Chan_CD011218</text>
+<rect x="925.0" y="477.8" width="90.0" height="112.2" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="942.0" y="469.8" font-size="18" font-family="Arial">0.234</text>
+<text x="970.0" y="622" text-anchor="middle" font-size="18" font-family="Arial">Theobald_2021</text>
+</svg>

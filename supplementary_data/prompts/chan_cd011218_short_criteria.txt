@@ -1,0 +1,12 @@
+# Dataset: Chan_CD011218
+# Prompt type: short criteria
+# Source: AI-assisted, researcher-curated concise criteria summary
+
+Review information:
+{review_data}
+
+Candidate title and abstract:
+{title_abstract}
+
+Task context:
+Represent this title/abstract record for systematic review screening. The downstream classifier will predict whether this record should be included or excluded for this review.

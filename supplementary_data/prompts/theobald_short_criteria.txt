@@ -1,0 +1,27 @@
+# Dataset: Theobald_2021
+# Prompt type: short criteria
+# Source: AI-assisted, researcher-curated concise criteria summary
+
+Title:
+{title}
+
+Abstract:
+{abstract}
+
+Eligibility criteria:
+Include empirical studies that test extended self-regulated learning training programs
+for university students.
+
+Eligible studies should directly teach cognitive, metacognitive, motivational, or
+resource management strategies related to self-regulated learning.
+
+Eligible outcomes include academic performance, cognitive strategies, metacognitive
+strategies, resource management strategies, or motivational outcomes.
+
+Exclude non-empirical papers, reviews, theoretical papers, one-time laboratory experiments,
+studies not conducted with university students, studies without direct self-regulated
+learning strategy instruction, studies without a control group or pre-post design,
+and studies without sufficient quantitative outcome data.
+
+Task context:
+Represent this record for systematic review screening. The downstream classifier will predict INCLUDE versus EXCLUDE.

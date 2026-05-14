@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840">
+<rect width="100%" height="100%" fill="white"/>
+<text x="120" y="46" font-size="34" font-family="Arial" font-weight="700">Effect of criteria prompt and regularization on WSS@95</text>
+<line x1="120" y1="630.0" x2="1330" y2="630.0" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="636.0" font-size="18" font-family="Arial">-0.1</text>
+<line x1="120" y1="582.7" x2="1330" y2="582.7" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="588.7" font-size="18" font-family="Arial">0.0</text>
+<line x1="120" y1="488.2" x2="1330" y2="488.2" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="494.2" font-size="18" font-family="Arial">0.2</text>
+<line x1="120" y1="393.6" x2="1330" y2="393.6" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="399.6" font-size="18" font-family="Arial">0.4</text>
+<line x1="120" y1="299.1" x2="1330" y2="299.1" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="305.1" font-size="18" font-family="Arial">0.6</text>
+<line x1="120" y1="204.5" x2="1330" y2="204.5" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="210.5" font-size="18" font-family="Arial">0.8</text>
+<line x1="120" y1="110.0" x2="1330" y2="110.0" stroke="#DDD" stroke-width="1"/>
+<text x="55" y="116.0" font-size="18" font-family="Arial">1.0</text>
+<line x1="120" y1="110" x2="120" y2="630" stroke="black" stroke-width="2"/>
+<line x1="120" y1="582.7" x2="1330" y2="582.7" stroke="black" stroke-width="2"/>
+<rect x="193.7" y="227.9" width="61.0" height="354.8" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="193.7" y="221.9" font-size="16" font-family="Arial">0.751</text>
+<rect x="258.7" y="313.1" width="61.0" height="269.6" fill="#55A868" stroke="black" stroke-width="1"/>
+<text x="258.7" y="307.1" font-size="16" font-family="Arial">0.570</text>
+<rect x="323.7" y="276.1" width="61.0" height="306.6" fill="#C44E52" stroke="black" stroke-width="1"/>
+<text x="323.7" y="270.1" font-size="16" font-family="Arial">0.649</text>
+<rect x="388.7" y="309.0" width="61.0" height="273.8" fill="#8172B2" stroke="black" stroke-width="1"/>
+<text x="388.7" y="303.0" font-size="16" font-family="Arial">0.579</text>
+<text x="321.7" y="662" text-anchor="middle" font-size="18" font-family="Arial">Anmarkrud_2022</text>
+<rect x="597.0" y="244.6" width="61.0" height="338.1" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="597.0" y="238.6" font-size="16" font-family="Arial">0.715</text>
+<rect x="662.0" y="439.2" width="61.0" height="143.5" fill="#55A868" stroke="black" stroke-width="1"/>
+<text x="662.0" y="433.2" font-size="16" font-family="Arial">0.304</text>
+<rect x="727.0" y="439.9" width="61.0" height="142.8" fill="#C44E52" stroke="black" stroke-width="1"/>
+<text x="727.0" y="433.9" font-size="16" font-family="Arial">0.302</text>
+<rect x="792.0" y="433.7" width="61.0" height="149.0" fill="#8172B2" stroke="black" stroke-width="1"/>
+<text x="792.0" y="427.7" font-size="16" font-family="Arial">0.315</text>
+<text x="725.0" y="662" text-anchor="middle" font-size="18" font-family="Arial">Chan_CD011218</text>
+<rect x="1000.3" y="472.2" width="61.0" height="110.5" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="1000.3" y="466.2" font-size="16" font-family="Arial">0.234</text>
+<rect x="1065.3" y="582.7" width="61.0" height="23.6" fill="#55A868" stroke="black" stroke-width="1"/>
+<text x="1065.3" y="622.4" font-size="16" font-family="Arial">-0.050</text>
+<rect x="1130.3" y="486.8" width="61.0" height="95.9" fill="#C44E52" stroke="black" stroke-width="1"/>
+<text x="1130.3" y="480.8" font-size="16" font-family="Arial">0.203</text>
+<rect x="1195.3" y="582.7" width="61.0" height="23.6" fill="#8172B2" stroke="black" stroke-width="1"/>
+<text x="1195.3" y="622.4" font-size="16" font-family="Arial">-0.050</text>
+<text x="1128.3" y="662" text-anchor="middle" font-size="18" font-family="Arial">Theobald_2021</text>
+<rect x="120" y="710" width="18" height="16" fill="#4C72B0" stroke="black" stroke-width="1"/>
+<text x="146" y="723" font-size="17" font-family="Arial">short, C=0.01</text>
+<rect x="120" y="734" width="18" height="16" fill="#55A868" stroke="black" stroke-width="1"/>
+<text x="146" y="747" font-size="17" font-family="Arial">short, C=1.0</text>
+<rect x="120" y="758" width="18" height="16" fill="#C44E52" stroke="black" stroke-width="1"/>
+<text x="146" y="771" font-size="17" font-family="Arial">full, C=0.01</text>
+<rect x="120" y="782" width="18" height="16" fill="#8172B2" stroke="black" stroke-width="1"/>
+<text x="146" y="795" font-size="17" font-family="Arial">full, C=1.0</text>
+</svg>
